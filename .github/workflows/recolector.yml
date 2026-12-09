@@ -1,0 +1,34 @@
+name: recolector
+
+# Cada 15 minutos hace una ráfaga de 5 consultas (una por minuto) al feed público del Bike Rio y suma los resultados a ./datos.
+# GitHub no garantiza la hora exacta de las corridas programadas (pueden demorarse o saltearse con mucha carga): por eso cada corrida
+# compara solo las consultas de su propia ráfaga y el análisis trabaja con tasas por minuto observado, no con totales.
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recolector
+  cancel-in-progress: false
+
+jobs:
+  recolectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recolectar
+        run: python3 recolector.py
+      - name: Guardar los datos en el repositorio
+        run: |
+          git config user.name "bike-rio-bot"
+          git config user.email "bike-rio-bot@users.noreply.github.com"
+          git add datos
+          if ! git diff --cached --quiet; then
+            git commit -m "datos $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi
