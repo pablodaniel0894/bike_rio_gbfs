@@ -25,7 +25,7 @@ SONDEOS = int(os.environ.get('SONDEOS', '5'))
 PAUSA_SEG = int(os.environ.get('PAUSA_SEG', '60'))
 UMBRAL_REPOSICION = int(os.environ.get('UMBRAL_REPOSICION', '6'))
 DATOS = os.environ.get('DATOS_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'datos'))
-UTC_RIO = timedelta(hours=-3)   # Río no tiene horario de verano desde 2019
+UTC_RIO = timedelta(hours=-3)   # UTC-3: la misma hora que Buenos Aires (Río no tiene horario de verano desde 2019)
 MAX_INTERVALO_MIN = 5.0         # si entre dos consultas pasó más que esto (la red falló), el intervalo no se usa
 STALE_MIN = 120
 
@@ -197,7 +197,7 @@ def main():
 
     ret = sum(v['ret_m'] + v['ret_e'] for v in por_hora.values())
     print(f"Ráfaga de {len(sondeos)} consultas ({usados} intervalos usados): {ret:.1f} retiradas estimadas, "
-          f"{sum(v['repo_eventos'] for v in por_hora.values()):.0f} reposiciones detectadas. Foto: {local0:%Y-%m-%d %H:%M} (hora de Río).")
+          f"{sum(v['repo_eventos'] for v in por_hora.values()):.0f} reposiciones detectadas. Foto: {local0:%Y-%m-%d %H:%M} (hora de Buenos Aires).")
 
 
 if __name__ == '__main__':

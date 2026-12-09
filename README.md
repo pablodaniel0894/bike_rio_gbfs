@@ -26,7 +26,7 @@ y las proyecta a la hora o al día; y las retiradas por tipo de bicicleta son es
 |---|---|
 | `estaciones.csv` | catálogo: id, nombre, ubicación, puertos y si es «estación con carga» (campo `is_charging_station` del feed) |
 | `fotos.csv` | una fila por corrida: bicicletas disponibles, eléctricas, fuera de servicio, estaciones vacías y llenas |
-| `hora/AAAA-MM.csv` | por fecha y hora local de Río: minutos observados, retiradas y devoluciones (mecánicas `_m` y eléctricas `_e`), reposiciones, y bicicleta-minutos disponibles |
+| `hora/AAAA-MM.csv` | por fecha y hora de Buenos Aires (UTC-3, la misma que en Río): minutos observados, retiradas y devoluciones (mecánicas `_m` y eléctricas `_e`), reposiciones, y bicicleta-minutos disponibles |
 | `estacion_dia/AAAA-MM-DD.csv` | por estación y día: minutos observados, retiradas y devoluciones, reposiciones y bicicleta-minutos |
 
 Las retiradas por hora se proyectan como `retiradas / minutos observados × 60`. Las **retiradas por bicicleta disponible** salen de dividir las retiradas
