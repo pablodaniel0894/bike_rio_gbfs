@@ -155,7 +155,7 @@ id,nombre,lat,lon,puertos,con_carga
 168,Barão de Mesquita 174,-22.92088,-43.23191,19,0
 169,Conde de Bonfim 526,-22.92845,-43.23674,14,1
 170,Pereira de Siqueira,-22.92078,-43.22737,15,0
-171,Colégio Militar,-22.91637,-43.22641,2,0
+171,Colégio Militar,-22.91637,-43.22641,9,0
 172,Maracanãzinho,-22.91525,-43.22936,11,1
 173,SENAI Tijuca,-22.91552,-43.23233,15,0
 174,São Cristóvão,-22.91089,-43.22347,15,1
@@ -398,4 +398,5 @@ id,nombre,lat,lon,puertos,con_carga
 601,Praça Procópio Ferreira,-22.90451,-43.1903,19,0
 602,Prado Júnior,-22.96361,-43.17509,19,0
 603,Djalma Ulrich,-22.97879,-43.19118,11,0
+604,Siqueira Campos 194,-22.96536,-43.18874,15,0
 605,Pedra do Maroca,-22.96532,-43.19269,15,0
