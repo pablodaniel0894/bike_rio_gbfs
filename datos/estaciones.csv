@@ -1,0 +1,401 @@
+id,nombre,lat,lon,puertos,con_carga
+1,Central do Brasil,-22.90415,-43.19061,17,0
+2,Praça da República,-22.90743,-43.19029,19,0
+3,Praça Tiradentes,-22.90685,-43.18189,17,1
+4,Largo de São Francisco,-22.90559,-43.18007,17,0
+5,Largo da Carioca,-22.90787,-43.17769,23,0
+6,Praça Marechal Âncora,-22.90411,-43.17164,19,0
+7,Bossa Nova Mall,-22.91462,-43.16704,19,1
+9,Sala Cecília Meirelles,-22.91392,-43.17867,23,1
+10,Largo da Glória,-22.92054,-43.17739,19,0
+11,Praça Luiz de Camões,-22.92074,-43.1746,17,0
+12,Artur Bernardes,-22.92842,-43.17926,19,0
+14,Pereira da Silva,-22.93341,-43.18581,23,0
+15,Alegrete,-22.93856,-43.19359,15,1
+16,Praça São Judas Tadeu,-22.94057,-43.19801,23,1
+17,Oswaldo Cruz,-22.93845,-43.17358,19,0
+18,Praça Nicarágua,-22.94096,-43.17724,12,0
+19,Guilhermina Guinle,-22.94962,-43.18868,11,0
+20,Cobal,-22.95385,-43.19694,23,0
+21,Real Grandeza,-22.95416,-43.19291,15,1
+22,General Polidoro,-22.95716,-43.18882,15,0
+23,Pró Cardíaco Botafogo,-22.95611,-43.18563,19,1
+24,Lauro Müller,-22.95629,-43.17717,23,0
+25,UFRJ Praia Vermelha,-22.95259,-43.17625,19,1
+26,Iate Clube,-22.95339,-43.17313,23,0
+27,Pedra do Leme,-22.9621,-43.16541,31,0
+28,Praça Demétrio Ribeiro,-22.96182,-43.17552,29,0
+30,Santa Clara 98,-22.97065,-43.18791,17,1
+31,Santa Clara,-22.97228,-43.18644,30,1
+32,Bolívar,-22.97592,-43.18881,27,0
+33,Almirante Gonçalves,-22.97998,-43.19075,11,1
+34,Conselheiro Lafaiete,-22.98635,-43.19207,31,0
+35,Pedra do Arpoador,-22.9889,-43.19162,35,0
+36,Joaquim Nabuco,-22.98729,-43.19613,15,0
+37,Gomes Carneiro,-22.98631,-43.19745,14,1
+38,Garcia D'Ávila,-22.98582,-43.20928,32,1
+39,Aníbal de Mendonça,-22.98545,-43.21151,11,1
+40,Afrânio,-22.98621,-43.21752,17,1
+41,Maria Quitéria,-22.98063,-43.20705,19,1
+42,Metrô Lagoa,-22.97902,-43.20097,19,0
+43,Parque da Catacumba,-22.97565,-43.20016,17,0
+44,Epitácio Pessoa 4224,-22.96963,-43.20585,19,0
+45,Epitácio Pessoa 4794,-22.96549,-43.20357,19,0
+46,Clube Piraquê,-22.96642,-43.21672,23,1
+47,Parque dos Patins,-22.97241,-43.21745,15,0
+48,Parque das Figueiras,-22.97607,-43.21861,19,0
+49,Shopping da Gávea,-22.97548,-43.22788,15,0
+50,Praça Sibélius,-22.97773,-43.22643,23,0
+51,Cidade Nova,-22.91064,-43.20567,17,0
+52,Medalha Milagrosa,-22.91563,-43.21243,14,0
+53,Gaffrée e Guinle,-22.91585,-43.22155,11,0
+54,Morais e Silva,-22.91252,-43.22227,19,0
+55,Mata Machado,-22.9125,-43.22622,17,0
+56,Praça Varnhagen,-22.91935,-43.23363,23,0
+57,Praça Niterói,-22.91582,-43.23503,15,0
+58,Estádio Célio de Barros,-22.91255,-43.23399,23,0
+59,Boulevard 28 de setembro 157,-22.91476,-43.24012,11,0
+60,Maxwell,-22.92008,-43.24378,15,0
+61,SESC Tijuca,-22.92436,-43.24227,17,0
+62,Colégio N. S. da Misericórdia,-22.92576,-43.24558,15,0
+63,Praça Xavier de Brito,-22.9322,-43.24276,15,0
+64,Metrô Uruguai,-22.93211,-43.23962,19,0
+65,Metrô Uruguaiana,-22.90262,-43.18223,23,0
+66,Estação de Bondes,-22.91003,-43.17843,9,1
+67,Gomes Freire,-22.91273,-43.18299,15,0
+68,Rua do Catete,-22.92343,-43.17721,23,0
+69,Palácio do Catete,-22.92698,-43.17653,23,0
+70,Praça São Salvador,-22.93403,-43.1798,23,0
+71,Figueiredo De Magalhães 28,-22.97144,-43.18491,19,0
+73,Furnas,-22.95644,-43.1916,23,0
+74,Visconde de Caravelas,-22.95673,-43.19486,19,0
+75,Pinheiro Guimarães,-22.95882,-43.19641,15,1
+76,Baixo Gávea,-22.9731,-43.22529,19,0
+77,Cine Leblon,-22.981,-43.22107,16,1
+78,Fashion Mall,-22.99607,-43.25859,11,0
+79,São Conrado,-22.99867,-43.25794,11,0
+80,Praça São Conrado,-23.00054,-43.2708,19,0
+81,General Venâncio Flores,-22.98621,-43.22457,15,1
+82,Antero de Quental,-22.98495,-43.22315,28,1
+83,Cupertino Durão,-22.98673,-43.22018,31,0
+84,Ataulfo de Paiva,-22.98385,-43.21962,15,1
+85,Jardim de Alah,-22.98384,-43.21593,23,0
+86,Henrique Dumont,-22.98604,-43.21383,35,0
+87,Barão da Torre 631,-22.9828,-43.21232,17,1
+88,Barão da Torre 577,-22.98297,-43.20933,19,0
+89,Praça Nossa Senhora da Paz,-22.98424,-43.20654,15,1
+90,Joana Angélica,-22.98491,-43.20504,11,1
+91,Visconde de Pirajá,-22.98441,-43.20311,11,1
+92,Alberto de Campos,-22.98123,-43.2028,15,0
+93,Praça Nossa Senhora Auxiliadora,-22.97787,-43.22225,15,0
+94,Farme de Amoedo 118,-22.98251,-43.20057,15,1
+95,General Osório,-22.98472,-43.19705,17,0
+96,Posto 6,-22.9865,-43.18939,19,1
+97,Júlio de Castilhos,-22.98388,-43.19043,15,1
+98,Bulhões de Carvalho,-22.98463,-43.19338,15,1
+99,Sá Ferreira,-22.98193,-43.19502,11,0
+100,Souza Lima,-22.9818,-43.19087,11,1
+101,Leopoldo Miguez,-22.97752,-43.19171,19,1
+102,Metrô Cantagalo,-22.97648,-43.19422,27,0
+103,Barão de Ipanema,-22.97429,-43.19096,15,0
+104,Assunção,-22.94365,-43.18598,11,1
+105,Dias da Rocha,-22.97305,-43.18869,17,1
+107,Figueiredo Magalhães,-22.96608,-43.18941,19,1
+109,Metrô Siqueira Campos,-22.96755,-43.18733,35,0
+111,Siqueira Campos,-22.97031,-43.18373,19,1
+112,Mureta da Urca,-22.95033,-43.16752,19,0
+113,República do Peru,-22.96595,-43.18326,15,1
+114,Cardeal Arcoverde,-22.96499,-43.18042,23,1
+116,Praça do Lido,-22.96479,-43.17581,17,1
+117,Antônio Vieira,-22.96418,-43.17238,27,0
+118,Anchieta,-22.96333,-43.16988,15,0
+119,Parque Lage,-22.96123,-43.21166,11,1
+120,Rua da Passagem,-22.95238,-43.18237,23,0
+121,Mourisco,-22.94966,-43.18093,23,0
+122,Botafogo Praia Shopping,-22.94782,-43.18259,23,0
+123,Bambina,-22.94934,-43.18607,14,1
+124,Praça Joia Valansi,-22.9453,-43.18394,15,0
+125,Edifício Argentina,-22.94272,-43.18086,19,1
+126,Clarice Índio do Brasil,-22.94004,-43.17865,15,1
+127,Honório de Barros,-22.93911,-43.17649,15,1
+128,Palácio da Cidade,-22.95126,-43.194,19,0
+129,Voluntários 229,-22.95328,-43.18942,11,0
+131,Metrô Botafogo,-22.95181,-43.18404,23,0
+132,Escola Eleva,-22.95355,-43.17946,19,0
+133,Pasteur,-22.95407,-43.16866,15,0
+134,Pão de Açúcar,-22.95426,-43.16483,23,0
+136,Metrô Flamengo,-22.93728,-43.17805,15,1
+137,Tucumam,-22.93513,-43.17401,19,0
+138,Praça José de Alencar,-22.93348,-43.1776,15,0
+139,Buarque de Macedo,-22.92961,-43.17393,23,1
+140,Largo do Machado,-22.93069,-43.17771,29,0
+141,Barra Shopping,-22.99941,-43.35665,15,0
+142,Praia do Flamengo,-22.92713,-43.17354,19,0
+143,Fluminense,-22.93597,-43.18432,15,0
+145,Praça David Ben Gurion,-22.93787,-43.19026,19,0
+146,Planetário da Gávea,-22.97921,-43.23102,15,0
+148,Bartolomeu Mitre,-22.98157,-43.22372,15,1
+149,Rainha Guilhermina,-22.98522,-43.22666,15,0
+150,Praça Atahualpa,-22.98806,-43.22771,15,1
+152,Parque Brig. Faria Lima,-22.97895,-43.21712,11,0
+153,Epitácio Pessoa,-22.98048,-43.211,19,0
+154,Curva do Calombo,-22.97387,-43.20528,17,0
+155,Viaduto Saint Hilaire,-22.96304,-43.20421,19,0
+157,Borges de Medeiros,-22.96288,-43.20732,19,0
+158,Lagoa Vasco da Gama,-22.96299,-43.20923,19,1
+159,Hospital da Lagoa,-22.96271,-43.21617,15,0
+160,Lineu de Paula Machado,-22.96427,-43.21624,14,1
+161,Jd. Botânico 716,-22.96548,-43.21881,11,0
+162,Pacheco Leão,-22.96529,-43.2225,17,0
+163,Viúva Lacerda,-22.95719,-43.19888,17,0
+164,Shopping Tijuca,-22.92163,-43.23602,17,0
+165,Tijuca off shopping,-22.92366,-43.23598,15,0
+166,Rabicho Tijuca,-22.92589,-43.23523,11,0
+167,Metrô Saens Pena,-22.92444,-43.2326,31,0
+168,Barão de Mesquita 174,-22.92088,-43.23191,19,0
+169,Conde de Bonfim 526,-22.92845,-43.23674,14,1
+170,Pereira de Siqueira,-22.92078,-43.22737,15,0
+171,Colégio Militar,-22.91637,-43.22641,2,0
+172,Maracanãzinho,-22.91525,-43.22936,11,1
+173,SENAI Tijuca,-22.91552,-43.23233,15,0
+174,São Cristóvão,-22.91089,-43.22347,15,1
+175,Félix da Cunha,-22.92296,-43.22236,23,0
+176,Radial Oeste,-22.91067,-43.22244,15,0
+177,Senador Furtado,-22.91034,-43.22042,15,0
+178,Praça da Bandeira,-22.91224,-43.21523,19,0
+179,Haddock Lobo,-22.92098,-43.21863,19,0
+180,Joaquim Palhares,-22.91255,-43.21033,15,0
+181,Júlio do Carmo,-22.91054,-43.20241,15,0
+182,Metrô Praça Onze,-22.90965,-43.20009,19,0
+183,Defensoria Pública,-22.90876,-43.16959,19,0
+184,Cinelândia,-22.9109,-43.17553,19,0
+185,Rua da Lapa,-22.91553,-43.17785,17,1
+186,Lúcio de Mendonça,-22.91545,-43.22455,11,0
+187,Extra Mariz e Barros,-22.91791,-43.22397,17,0
+188,Metrô São Francisco Xavier,-22.92043,-43.22257,17,0
+189,Mariz e Barros,-22.91451,-43.21935,15,0
+190,Metrô Afonso Pena,-22.91793,-43.21759,31,0
+192,Saens Pena Medical Center,-22.9237,-43.22935,10,1
+193,Uruguai,-22.92884,-43.24337,15,0
+194,Batalhão de Polícia do Exército,-22.9242,-43.2389,17,1
+195,Senador Muniz Freire,-22.92102,-43.24014,15,0
+196,Ribeiro Guimarães,-22.91867,-43.23761,15,1
+197,Octacílio Negrão de Lima,-22.91798,-43.24155,15,0
+198,Conde de Bonfim,-22.92455,-43.22681,15,0
+199,Metrô Estácio,-22.91293,-43.2061,27,0
+200,Armazém da Utopia,-22.89326,-43.19071,15,0
+201,AquaRio,-22.89267,-43.19325,15,0
+202,Armazém 3,-22.89506,-43.18685,19,0
+203,Praça Mauá,-22.89686,-43.18152,19,0
+204,São Bento,-22.8984,-43.17949,17,1
+205,Praça Barão de Ladário,-22.89894,-43.17687,17,0
+206,Tribunal Marítimo,-22.90135,-43.17497,15,0
+207,R. da Alfândega,-22.90206,-43.17898,23,1
+208,Av. Passos,-22.90201,-43.1843,17,1
+209,Rua da Quitanda,-22.90401,-43.17656,19,0
+210,Praça XV,-22.90226,-43.17394,29,0
+212,Buraco do Lume,-22.90621,-43.17592,15,0
+213,Praça do Expedicionário,-22.90676,-43.17287,19,0
+214,Poeta Manuel Bandeira,-22.91023,-43.17199,21,1
+215,Aeroporto Santos Dumont,-22.9113,-43.16815,23,0
+217,Balança Mas Não Cai,-22.90634,-43.19382,15,0
+220,Santuário Nossa Senhora de Fátima,-22.91241,-43.19205,19,0
+221,Rua do Riachuelo,-22.91463,-43.18516,15,0
+222,Rua do Senado,-22.91063,-43.18927,17,0
+223,Henrique Valadares,-22.91113,-43.18582,17,1
+224,Catedral Metropolitana,-22.90955,-43.18091,15,1
+225,República do Líbano,-22.90734,-43.18576,11,0
+226,Rua do Rezende,-22.91377,-43.18801,23,1
+228,Praça do Itamaraty,-22.90346,-43.18721,19,0
+229,Hotel Novo Mundo,-22.92496,-43.17284,17,1
+230,Metrô São Conrado,-22.99359,-43.25362,19,0
+231,Prefeito Mendes de Morais,-22.99956,-43.26626,15,0
+232,Parque Madureira I,-22.87015,-43.34016,29,0
+233,Parque Madureira II,-22.85622,-43.35191,31,0
+234,Pier Barra da Tijuca,-23.01446,-43.29797,15,0
+235,R. Tenente Airton Pereira,-23.01451,-43.30161,15,0
+236,Praça Jornalista Mário Filho,-23.01477,-43.30666,15,0
+237,Adilson Serôa da Motta,-23.01369,-43.30969,15,0
+238,Port Brise,-23.01382,-43.31385,15,0
+239,Praça São Perpétuo,-23.01299,-43.31721,15,0
+240,Windsor Barra,-23.01217,-43.32127,15,0
+241,Posto 4 Barra,-23.01127,-43.32577,15,0
+242,Posto 5 Barra,-23.01063,-43.33112,13,1
+244,Condomínio Vivendas,-23.01023,-43.33954,11,0
+246,Barrabella,-23.01012,-43.34501,15,0
+247,Praça Pimentinha,-23.00372,-43.32522,19,0
+248,Downtown,-23.00429,-43.32072,14,1
+250,Professor Souza Araújo,-23.00721,-43.3169,11,0
+252,Parque das Rosas,-23.00075,-43.35182,19,0
+253,Olegário Maciel,-23.0126,-43.30551,11,0
+254,Museu do amanhã,-22.89669,-43.18056,11,0
+255,Praça Euvaldo Lodi,-23.00869,-43.30413,11,0
+256,Humaitá,-22.96048,-43.20273,15,1
+257,Metrô Jardim Oceânico,-23.00735,-43.31095,23,1
+259,Posto 9 Recreio,-23.02288,-43.44945,17,0
+260,Posto 12 Recreio,-23.03027,-43.46899,27,0
+261,Praça Soldado Geraldo da Cruz,-23.01015,-43.32095,15,0
+262,Jardim Marapendi,-23.01011,-43.35092,15,0
+263,Almare,-23.01027,-43.35718,11,0
+271,Alfa Barra II,-23.01077,-43.36942,11,0
+273,Sacadura Cabral,-22.89736,-43.18235,17,0
+285,Gláucio Gil Praia,-23.02516,-43.45701,11,0
+287,Dez e meio,-23.02722,-43.4633,11,0
+290,Barra World,-23.00989,-43.44109,11,0
+293,Praia da Macumba,-23.03135,-43.47958,18,0
+295,Clube Caiçaras,-22.98063,-43.2132,19,0
+299,AQWA Corporate,-22.8936,-43.19627,11,0
+304,Marechal Jofre,-22.91895,-43.2657,11,0
+305,Teófilo Otoni,-22.90013,-43.17902,23,0
+313,Pirajá 153,-22.98455,-43.19994,11,0
+314,AABB Tijuca,-22.91919,-43.21365,17,0
+329,Casas Casadas,-22.93517,-43.18853,17,0
+330,Shopping Leblon,-22.98214,-43.21791,11,1
+336,Maxwell 431,-22.92251,-43.24754,17,0
+337,Campo de São Cristóvão,-22.89841,-43.21942,19,0
+338,Campo de São Cristóvão 2,-22.89562,-43.22044,23,0
+339,Tijolinho,-22.92453,-43.25157,17,0
+340,Rua São Cristóvão,-22.90179,-43.21728,15,0
+342,Voluntários da Pátria,-22.95221,-43.18683,11,0
+343,Silva Pinto,-22.9163,-43.2477,15,0
+344,Constante Ramos,-22.97434,-43.18828,15,0
+345,Praça Edmundo Rêgo,-22.92278,-43.26436,27,0
+346,Praça da Apoteose,-22.91418,-43.19595,31,0
+347,Janeiro Hotel,-22.98659,-43.22268,27,0
+349,General Glicério,-22.94019,-43.19166,15,0
+350,Bairro de Fátima,-22.91656,-43.18829,23,0
+351,Lavradio,-22.90921,-43.1832,19,0
+352,Chafariz do Lagarto,-22.91173,-43.19511,11,0
+353,Quinta da Boa Vista,-22.90939,-43.22267,15,0
+354,Praça Pedro II,-22.90448,-43.21826,11,0
+355,Largo Pedro Lobiano,-22.89979,-43.22283,11,0
+356,Praça Waldemar Costa e Silva,-22.90709,-43.21776,15,0
+357,Paróquia de São Cristóvão,-22.89593,-43.21553,17,0
+358,HUPE,-22.91402,-43.23756,15,0
+360,Aristides Lobo,-22.92051,-43.2086,11,0
+361,Praça Condessa Paulo de Frontin,-22.92444,-43.2092,19,0
+362,Colégio Sion,-22.93822,-43.19518,23,0
+363,ASBAC,-22.92402,-43.25465,11,0
+364,E. M. Mário Cláudio,-22.91744,-43.21128,23,0
+365,Extra Maracanã,-22.92789,-43.23974,11,0
+366,Boulevard Rio Shopping,-22.91878,-43.25074,27,0
+367,McDonald's Off Shopping,-22.92302,-43.23444,31,0
+370,Carvalho de Mendonça,-22.96542,-43.17841,17,0
+371,Sinuca da Lapa,-22.91403,-43.18234,15,0
+372,Praia de Botafogo,-22.94583,-43.18253,15,0
+373,Bartolomeu Portela,-22.95085,-43.17622,15,0
+374,Fernandes Guimarães,-22.95412,-43.18289,19,0
+375,Av. Maracanã,-22.91739,-43.23115,15,0
+376,Emília Sampaio,-22.91943,-43.2576,11,0
+377,Edifício São Januário,-22.89896,-43.22593,19,0
+378,Quinta D'Or,-22.9058,-43.2204,15,0
+379,Promenade São Clemente,-22.94993,-43.19099,17,1
+381,Rua Sabino Vieira,-22.90167,-43.2257,15,0
+382,Visconde de Abaeté,-22.9158,-43.24387,19,0
+389,Palácio Guanabara,-22.93857,-43.18269,11,0
+391,Praça Professor Francisco D'Áuria,-22.92383,-43.25866,17,0
+404,Hilário de Gouvêia,-22.96971,-43.18286,27,0
+416,Praça Gabriel Soares,-22.93092,-43.23444,15,0
+417,Pereira Reis,-22.89741,-43.20272,15,0
+418,Rodolfo Dantas,-22.96597,-43.17906,19,0
+419,Highlight Botafogo,-22.95564,-43.17809,19,0
+421,Maison Laranjeiras,-22.93302,-43.18356,23,0
+422,Praça Sachet,-22.92608,-43.24869,11,0
+424,Parque Recanto do Trovador,-22.91702,-43.26171,19,0
+425,Largo da Memória,-22.97914,-43.2246,27,0
+426,Parque dos Pedalinhos,-22.97356,-43.20208,15,0
+427,Nascimento Bitencourt,-22.96105,-43.21453,15,0
+429,Radial Sul,-22.94608,-43.18798,15,0
+430,Túnel Velho,-22.96391,-43.19211,15,0
+431,Rua Paissandu,-22.93675,-43.18223,11,0
+432,Dona Delfina,-22.92991,-43.2406,11,0
+433,Evaristo da Veiga,-22.91058,-43.17732,11,0
+434,General Justo,-22.9071,-43.16875,23,0
+435,Glória D'Or,-22.92123,-43.18033,19,0
+436,Silveira Martins,-22.9259,-43.17836,11,0
+437,Fernando Osório,-22.93658,-43.17582,11,0
+438,Universidade Santa Úrsula,-22.94079,-43.18246,11,0
+439,Quinta da Boa Vista 2,-22.90878,-43.22243,15,0
+440,Padre Leonel Franca,-22.97883,-43.22887,11,0
+442,Instituto Benjamin Constant,-22.95338,-43.1711,11,0
+443,Colégio São Paulo,-22.98767,-43.1952,27,0
+446,Mirante da Niemeyer,-22.99078,-43.2292,17,0
+448,Pontal de Sernambetiba,-23.03145,-43.47297,11,0
+451,Aristides Lôbo 214,-22.923,-43.20876,11,0
+452,Mais São Cristóvão,-22.89991,-43.22884,19,0
+459,Praça Manuel Campos da Paz,-22.96707,-43.18173,17,0
+460,Acesso C - Metrô Botafogo,-22.94947,-43.18396,23,0
+461,General Artigas,-22.98359,-43.22644,15,0
+462,Paróquia São José da Lagoa,-22.96433,-43.21479,15,0
+463,Roberto Dias Lopes,-22.96341,-43.17319,15,0
+464,Rua das Laranjeiras,-22.93206,-43.18105,11,0
+466,Almirante Tamandaré,-22.9321,-43.17481,19,0
+467,Graça Aranha,-22.90831,-43.17449,15,0
+468,Duvivier,-22.9662,-43.17756,19,0
+469,Fundição Progresso,-22.9126,-43.18073,19,0
+470,Muda,-22.93228,-43.24643,19,0
+471,Instituto de Pesquisa Jardim Botânico,-22.96546,-43.22801,19,0
+473,Largo Maria Portugal,-22.93668,-43.19003,11,0
+474,Morro da Viúva,-22.94165,-43.17314,15,0
+477,Santa Clara 50,-22.97169,-43.18694,15,0
+479,Largo do Catumbi,-22.91749,-43.19474,19,0
+487,Praça Marechal Hermes,-22.90047,-43.20763,11,0
+488,Sãens Peña - General Roca,-22.92515,-43.23301,15,0
+489,Lauro Sodré,-22.95632,-43.17733,23,0
+490,General Dionísio ,-22.95619,-43.19771,11,0
+491,Fundação Bradesco,-22.92015,-43.21525,18,0
+492,Praça Maracanã,-22.91341,-43.23498,15,0
+494,Largo da Prainha,-22.8972,-43.18405,19,0
+495,Praça Paris,-22.91713,-43.17698,19,0
+497,SENAC Bambina,-22.94716,-43.18569,15,0
+498,Dataprev - Botafogo,-22.95358,-43.18609,19,0
+499,Sérgio Porto,-22.95903,-43.19995,11,0
+500,Novotel Leme,-22.962,-43.16834,11,0
+501,Viveiros de Castro,-22.96384,-43.17639,23,0
+503,Museu da Imagem e do Som (MIS),-22.97909,-43.18977,27,0
+504,Copanema,-22.98376,-43.19401,11,0
+505,Largo Fernando Torres,-22.98086,-43.20411,19,0
+506,Teixeira de Melo,-22.98661,-43.19867,27,0
+508,Praça do Ipê,-22.9769,-43.2307,19,0
+509,Dois de Dezembro,-22.92982,-43.17726,19,0
+518,Xavier da Silveira,-22.97719,-43.18962,11,0
+519,Rainha Elisabeth,-22.98479,-43.18993,15,0
+520,Term. Cosme Velho,-22.94003,-43.20026,11,0
+521,Prado Júnior,-22.96497,-43.17443,17,0
+522,Artur da Távola,-22.93575,-43.24398,19,0
+523,Largo de São Conrado,-22.99874,-43.27016,19,0
+524,Medeiros Pássaro,-22.93758,-43.24631,17,0
+525,Praça Professor Pinheiro Guimarães,-22.93959,-43.24937,19,0
+526,ISERJ,-22.91247,-43.21769,15,0
+528,Nossa Senhora de Lourdes,-22.92096,-43.25369,15,0
+529,Indiana,-22.94233,-43.25354,15,0
+530,Terminal Usina,-22.94671,-43.25729,19,0
+531,Riviera Country Club,-23.01043,-43.33526,17,0
+536,Armando Lombardi,-23.00737,-43.30765,11,0
+538,Rotary Internacional,-22.90416,-43.222,11,0
+539,Mendes Tavares,-22.91876,-43.25393,15,0
+540,Gomes Braga,-22.92269,-43.25028,15,0
+541,Marista São José,-22.94087,-43.25052,15,0
+542,Praça Tobias Barreto,-22.91322,-43.24227,15,0
+543,Sukyo Makihari,-22.94609,-43.2552,15,0
+548,Tavares de Lira,-22.93201,-43.17909,15,0
+549,Maria Angélica,-22.96094,-43.20787,15,0
+551,Martim Afonso,-22.96196,-43.16699,15,0
+555,Olímpio Mourão Filho,-22.99283,-43.25351,15,0
+565,Rodrigo Otávio,-22.97474,-43.22639,15,0
+566,Rua de Santana,-22.9095,-43.19365,17,0
+567,Praça Cacilda Becker,-22.95264,-43.16903,17,0
+570,Erasmo Braga,-22.90484,-43.17361,11,0
+576,Bulhões de Carvalho 542,-22.98281,-43.1943,23,0
+577,Aires Saldanha 71,-22.97794,-43.18951,15,0
+590,Aristides Espínola,-22.98764,-43.22633,11,0
+593,INCA,-22.91252,-43.18975,15,0
+594,Sá Ferreira 3628,-22.98084,-43.19024,19,0
+595,Alm. Saldanha da Gama,-22.98574,-43.21591,15,0
+597,Barão de Ipanema,-22.97539,-43.18811,19,0
+598,Detran Presidente Vargas,-22.90302,-43.18296,10,0
+600,Visconde de Inhaúma 37,-22.89925,-43.17736,31,0
+601,Praça Procópio Ferreira,-22.90451,-43.1903,19,0
+602,Prado Júnior,-22.96361,-43.17509,19,0
+603,Djalma Ulrich,-22.97879,-43.19118,11,0
+605,Pedra do Maroca,-22.96532,-43.19269,15,0
