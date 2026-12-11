@@ -295,7 +295,6 @@ id,nombre,lat,lon,puertos,con_carga
 389,Palácio Guanabara,-22.93857,-43.18269,11,0
 391,Praça Professor Francisco D'Áuria,-22.92383,-43.25866,17,0
 404,Hilário de Gouvêia,-22.96971,-43.18286,27,0
-416,Praça Gabriel Soares,-22.93092,-43.23444,15,0
 417,Pereira Reis,-22.89741,-43.20272,15,0
 418,Rodolfo Dantas,-22.96597,-43.17906,19,0
 419,Highlight Botafogo,-22.95564,-43.17809,19,0
@@ -308,7 +307,6 @@ id,nombre,lat,lon,puertos,con_carga
 429,Radial Sul,-22.94608,-43.18798,15,0
 430,Túnel Velho,-22.96391,-43.19211,15,0
 431,Rua Paissandu,-22.93675,-43.18223,11,0
-432,Dona Delfina,-22.92991,-43.2406,11,0
 433,Evaristo da Veiga,-22.91058,-43.17732,11,0
 434,General Justo,-22.9071,-43.16875,23,0
 435,Glória D'Or,-22.92123,-43.18033,19,0
@@ -400,3 +398,5 @@ id,nombre,lat,lon,puertos,con_carga
 603,Djalma Ulrich,-22.97879,-43.19118,11,0
 604,Siqueira Campos 194,-22.96536,-43.18874,15,0
 605,Pedra do Maroca,-22.96532,-43.19269,15,0
+606,Igreja Batista Ágape,-22.97569,-43.19268,7,0
+607,Av. Nossa Sra. de Copacabana 960,-22.9762,-43.19024,11,0
